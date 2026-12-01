@@ -1,5 +1,3 @@
-Built by [Zuber Shaikh](https://www.zubershaikh.dev). Read the [full case study](https://www.zubershaikh.dev/projects/nyay-sahayak/) for the decisions and trade-offs.
-
 # Nyay Sahayak - AI Legal Assistant for Indians
 
 > **Your Personal Legal Aid Companion** - Get instant legal guidance, file complaints, and access government services in your preferred language.
@@ -127,26 +125,26 @@ Add your Vercel domain to Firebase authorized domains:
 
 ```
 Nyay-Sahayak-react-UI/
-Γö£ΓöÇΓöÇ backend/
-Γöé   Γö£ΓöÇΓöÇ api.py              # FastAPI backend
-Γöé   Γö£ΓöÇΓöÇ requirements.txt    # Python dependencies
-Γöé   Γö£ΓöÇΓöÇ Dockerfile          # Docker config for Railway
-Γöé   ΓööΓöÇΓöÇ nyay_memory/        # ChromaDB storage
-Γöé
-Γö£ΓöÇΓöÇ frontend/
-Γöé   Γö£ΓöÇΓöÇ src/
-Γöé   Γöé   Γö£ΓöÇΓöÇ components/     # React components
-Γöé   Γöé   Γö£ΓöÇΓöÇ hooks/          # Custom hooks
-Γöé   Γöé   Γö£ΓöÇΓöÇ pages/          # Page components
-Γöé   Γöé   Γö£ΓöÇΓöÇ config/         # API configuration
-Γöé   Γöé   Γö£ΓöÇΓöÇ firebase.js     # Firebase config
-Γöé   Γöé   ΓööΓöÇΓöÇ App.tsx         # Main app
-Γöé   Γö£ΓöÇΓöÇ vercel.json         # Vercel routing config
-Γöé   ΓööΓöÇΓöÇ package.json
-Γöé
-Γö£ΓöÇΓöÇ Dockerfile              # Main Docker config
-Γö£ΓöÇΓöÇ railway.json            # Railway config
-ΓööΓöÇΓöÇ README.md
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç backend/
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç api.py              # FastAPI backend
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç requirements.txt    # Python dependencies
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç Dockerfile          # Docker config for Railway
+╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç nyay_memory/        # ChromaDB storage
+╬ô├╢├⌐
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç frontend/
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç src/
+╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç components/     # React components
+╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç hooks/          # Custom hooks
+╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç pages/          # Page components
+╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç config/         # API configuration
+╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç firebase.js     # Firebase config
+╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç App.tsx         # Main app
+╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç vercel.json         # Vercel routing config
+╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç package.json
+╬ô├╢├⌐
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç Dockerfile              # Main Docker config
+╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç railway.json            # Railway config
+╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç README.md
 ```
 
 ## Environment Variables
@@ -177,8 +175,8 @@ Nyay-Sahayak-react-UI/
 
 ## Developers
 
-- **[@zubershk](https://github.com/zubershk)** ΓÇô Developer  
-- **[@TechJitu](https://github.com/TechJitu)** ΓÇô Developer
+- **[@zubershk](https://github.com/zubershk)** ╬ô├ç├┤ Developer  
+- **[@TechJitu](https://github.com/TechJitu)** ╬ô├ç├┤ Developer
 
 ## License
 
