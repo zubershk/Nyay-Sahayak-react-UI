@@ -125,26 +125,26 @@ Add your Vercel domain to Firebase authorized domains:
 
 ```
 Nyay-Sahayak-react-UI/
-╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç backend/
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç api.py              # FastAPI backend
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç requirements.txt    # Python dependencies
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç Dockerfile          # Docker config for Railway
-╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç nyay_memory/        # ChromaDB storage
-╬ô├╢├⌐
-╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç frontend/
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç src/
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç components/     # React components
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç hooks/          # Custom hooks
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç pages/          # Page components
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç config/         # API configuration
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç firebase.js     # Firebase config
-╬ô├╢├⌐   ╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç App.tsx         # Main app
-╬ô├╢├⌐   ╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç vercel.json         # Vercel routing config
-╬ô├╢├⌐   ╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç package.json
-╬ô├╢├⌐
-╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç Dockerfile              # Main Docker config
-╬ô├╢┬ú╬ô├╢├ç╬ô├╢├ç railway.json            # Railway config
-╬ô├╢├╢╬ô├╢├ç╬ô├╢├ç README.md
+├── backend/
+│   ├── api.py              # FastAPI backend
+│   ├── requirements.txt    # Python dependencies
+│   ├── Dockerfile          # Docker config for Railway
+│   └── nyay_memory/        # ChromaDB storage
+│
+├── frontend/
+│   ├── src/
+│   │   ├── components/     # React components
+│   │   ├── hooks/          # Custom hooks
+│   │   ├── pages/          # Page components
+│   │   ├── config/         # API configuration
+│   │   ├── firebase.js     # Firebase config
+│   │   └── App.tsx         # Main app
+│   ├── vercel.json         # Vercel routing config
+│   └── package.json
+│
+├── Dockerfile              # Main Docker config
+├── railway.json            # Railway config
+└── README.md
 ```
 
 ## Environment Variables
@@ -175,8 +175,8 @@ Nyay-Sahayak-react-UI/
 
 ## Developers
 
-- **[@zubershk](https://github.com/zubershk)** ╬ô├ç├┤ Developer  
-- **[@TechJitu](https://github.com/TechJitu)** ╬ô├ç├┤ Developer
+- **[@zubershk](https://github.com/zubershk)** – Developer  
+- **[@TechJitu](https://github.com/TechJitu)** – Developer
 
 ## License
 
